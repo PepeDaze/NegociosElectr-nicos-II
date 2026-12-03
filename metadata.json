@@ -1,0 +1,8 @@
+{
+  "name": "RutaFácil ERP — Concesiones",
+  "description": "Plataforma integral de operaciones, finanzas, inventario, mantenimiento de flota y nómina para concesiones de transporte urbano en Tuxpan, Veracruz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

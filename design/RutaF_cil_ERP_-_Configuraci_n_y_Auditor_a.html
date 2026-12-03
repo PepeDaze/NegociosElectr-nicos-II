@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed": "#001847", "surface-container-highest": "#d7e3fa", "surface-container-lowest": "#ffffff", "on-background": "#101c2c", "on-secondary": "#ffffff", "surface-container-high": "#dde9ff", "on-error-container": "#93000a", "primary-fixed-dim": "#b1c5ff", "primary-container": "#1a5bce", "tertiary-fixed": "#dbe1ff", "surface-variant": "#d7e3fa", "surface-container": "#e6eeff", "surface-container-low": "#eff3ff", "on-tertiary-fixed-variant": "#003ea8", "on-surface-variant": "#434653", "on-tertiary-container": "#d5ddff", "inverse-surface": "#253142", "on-primary-container": "#d4ddff", "surface-dim": "#cedbf1", "outline-variant": "#c3c6d6", "error-container": "#ffdad6", "inverse-primary": "#b1c5ff", "tertiary-fixed-dim": "#b4c5ff", "on-surface": "#101c2c", "on-error": "#ffffff", "primary": "#0044a6", "on-primary-fixed-variant": "#00409f", "tertiary": "#0041af", "error": "#ba1a1a", "on-secondary-fixed": "#151c25", "secondary-fixed-dim": "#c0c7d4", "secondary-fixed": "#dce3f0", "on-primary": "#ffffff", "primary-fixed": "#dae2ff", "on-tertiary": "#ffffff", "surface-tint": "#1257ca", "tertiary-container": "#0c57df", "outline": "#737785", "surface": "#f8f9ff", "on-secondary-fixed-variant": "#404752", "surface-bright": "#f8f9ff", "on-tertiary-fixed": "#00174b", "inverse-on-surface": "#ebf1ff", "on-secondary-container": "#5c636e", "secondary-container": "#d9e0ed", "background": "#f8f9ff", "secondary": "#585f6a" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "margin-lg": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter-lg": "1.5rem", "margin-md": "1.5rem", "space-xl": "2rem", "margin": "1rem", "space-md": "1rem", "gutter": "1rem" }, "fontFamily": { "label-md": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "body-md": ["Inter"], "numeric-data": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "headline-sm": ["Inter"] }, "fontSize": { "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "numeric-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-inverse-surface text-inverse-on-surface flex flex-col justify-between z-50 shadow-[0_4px_12px_-2px_rgba(10,17,26,0.15)]"><div class="flex flex-col"><div class="p-space-md border-b border-on-surface-variant/20 bg-inverse-surface"><div class="flex items-center gap-space-sm"><img alt="RutaFácil Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCbG5n7kErslcljuQ_jZaVLCDvEhfpduqogb6JYikFxntapy5iSTE94LoyebzIBh3XxHCjiuEJ8Ah6XQeGfTe6iXCuRwDJgHaDoUO3PsvehE-yRdkpc-a6KakdnDuDN0QKscD18Mu48ovs3NU1Ecd2uzTurd9BE1IIkhFsy8fSYLY-2lzSiHiS5mOnm_thGg9Gm9A_nNnb-Q_T4epdwOyibpQBPUXzklHqlpgUKZ_5Z"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-white tracking-tight">RutaFácil</span><span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">ERP Concesiones</span></div></div><div class="mt-space-sm flex items-center justify-between rounded bg-white/5 px-space-sm py-space-xs"><div class="flex items-center gap-space-xs"><span class="h-2 w-2 rounded-full bg-emerald-400"></span><span class="font-label-sm text-label-sm text-white/90">Concesión Tuxpan</span></div><span class="font-label-sm text-label-sm text-primary-fixed bg-primary-container/40 px-1.5 py-0.5 rounded">Activa</span></div></div><nav class="flex flex-col gap-1 p-space-sm" data-active-classes="bg-primary-container text-white font-label-md shadow-sm relative before:absolute before:left-0 before:top-0 before:bottom-0 before:w-1 before:bg-primary-fixed"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="resumen-ejecutivo" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Resumen Ejecutivo</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="finanzas-y-contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">account_balance</span><span>Finanzas y Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="inventario-y-refacciones" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span>Inventario y Refacciones</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="mantenimiento-de-flota" href="#"><span class="material-symbols-outlined text-[20px]">directions_bus</span><span>Mantenimiento de Flota</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="recursos-humanos-y-nomina" href="#"><span class="material-symbols-outlined text-[20px]">badge</span><span>Recursos Humanos y Nómina</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded text-white/70 hover:bg-white/10 hover:text-white transition-colors font-body-md text-body-md" data-path="configuracion-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span>Configuración &amp; Auditoría</span></a></nav></div><div class="p-space-md border-t border-on-surface-variant/20 bg-inverse-surface flex flex-col gap-space-sm"><div class="rounded bg-white/5 p-space-sm flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-white/60">GPS &amp; SAT Status</span><span class="font-label-sm text-label-sm text-emerald-400 font-semibold">En línea</span></div><div class="flex items-center justify-between text-white/80"><span class="font-body-sm text-body-sm">Telemetría Activa</span><span class="font-numeric-data text-numeric-data text-white/90">Ping 24ms</span></div></div><div class="flex items-center justify-between px-1"><span class="font-label-sm text-label-sm text-white/50">Período Fiscal</span><span class="font-label-sm text-label-sm font-semibold text-primary-fixed">Q2 2025</span></div><div class="flex items-center justify-between px-1"><span class="font-body-sm text-body-sm text-white/60">Soporte Concesión</span><span class="font-numeric-data text-numeric-data text-white/80">800-RUTA-TXP</span></div></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-[70px] bg-surface-container-lowest border-b border-outline-variant/40 z-40 px-gutter-lg flex items-center justify-between shadow-[0_1px_3px_0_rgba(10,17,26,0.05)]"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1.5 rounded border border-outline-variant/60"><span class="material-symbols-outlined text-primary text-[18px]">store</span><select class="bg-transparent font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer pr-space-xs"><option selected="">Terminal Central C. Juárez</option><option>Base Barra Norte</option><option>Patio Zapote Gordo</option><option>Todas las Terminales</option></select><span class="bg-primary-container text-white font-label-sm text-[10px] px-1.5 py-0.5 rounded">Tuxpan, Ver.</span></div><div class="relative flex-1"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full bg-surface-container-low border border-outline-variant/60 rounded pl-9 pr-14 py-1.5 font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Buscar por folio, factura, no. de serie o unidad..." type="text"/><span class="absolute right-2 top-1/2 -translate-y-1/2 bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px] px-1.5 py-0.5 rounded border border-outline-variant/40">Ctrl+K</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded border border-outline-variant/40"><span class="h-2 w-2 rounded-full bg-emerald-500"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Flota operativa:</span><span class="font-numeric-data text-numeric-data font-semibold text-on-surface">48/52</span><span class="font-label-sm text-label-sm text-secondary">(92%)</span></div><button class="relative p-2 rounded hover:bg-surface-container-high transition-colors text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 h-4 w-4 bg-error text-on-error font-label-sm text-[10px] rounded-full flex items-center justify-center font-bold">3</span></button><button class="flex items-center gap-space-xs bg-primary-container text-white px-space-md py-2 rounded font-body-md text-body-md font-semibold hover:bg-primary transition-colors shadow-sm focus:outline-2 focus:outline-offset-2 focus:outline-primary-container"><span>+ Nuevo Movimiento / Orden</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-outline-variant/40"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClfsRJcirXmhs2ifMKTl0FkmbtbznLSp_nLIGSmqGhovUx9_pQKubMvibD6-rulezOBlDKqum5Gj0w4EbZQw2s1sf_ygp_nMwdTiacTM0-YGjB0HiipXlL3x0JPmf5SIIO49gQyBOnF2ZhMKvxlUsU261livI4bhOnljush5N_DSoaxo702uJ_cyRX5OZDfYHbxacAaOwC7Z05cybUvLfkQ9OzPXFfGCJyDJP7sRQ"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Ing. Roberto Morales</span><span class="font-body-sm text-[11px] text-secondary leading-tight">Director de Operaciones &amp; Finanzas</span></div></div></div></header><main class="w-full pt-[70px] bg-background min-h-screen p-margin-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- Header Section -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary uppercase tracking-wider">
+<span>ERP RutaFácil</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Sistema</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary">Configuración &amp; Auditoría</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Administración del Sistema, Seguridad y Bitácora de Auditoría</h1>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="flex items-center gap-space-xs bg-surface-container-lowest text-on-surface px-space-md py-2 rounded-lg shadow-sm hover:bg-surface-container-low transition-colors font-label-md text-label-md cursor-pointer" id="btn-export-csv" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">download</span>
+<span>Exportar Log de Auditoría (CSV)</span>
+</button>
+<button class="flex items-center gap-space-xs bg-primary-container text-on-primary px-space-md py-2 rounded-lg shadow-sm hover:bg-primary transition-colors font-label-md text-label-md cursor-pointer" id="btn-save-changes" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Guardar Cambios</span>
+</button>
+</div>
+</div>
+<!-- Top KPI Row (4 Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-lg">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Estado de Integraciones</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">100%</span>
+<span class="font-label-md text-label-md text-primary">En Línea</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-primary-fixed text-on-primary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">SAT CFDI 4.0</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Telemetría GPS</span>
+<span class="px-space-sm py-0.5 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Validador RFID</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Usuarios con Acceso ERP</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">usuarios activos</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">group</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low px-space-sm py-1.5 rounded-lg">
+<span>3 Directivos</span>
+<span>•</span>
+<span>5 Contadores</span>
+<span>•</span>
+<span>10 Jefes Base/Taller</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Eventos Auditados (Hoy)</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">142</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">acciones registradas</span>
+</div>
+</div>
+<div class="w-16 h-10 text-primary flex items-center justify-end">
+<svg class="w-full h-full" fill="none" viewbox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 26L12 20L22 23L34 11L46 15L62 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle cx="62" cy="4" fill="currentColor" r="3"></circle>
+</svg>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-primary-fixed/60 text-on-primary-fixed px-space-sm py-1.5 rounded-lg font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>0 intentos de acceso no autorizado</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Último Respaldo en la Nube</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface tabular-nums">Hoy, 04:00 AM</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-secondary-container text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">encrypted</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cifrado AES-256</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Verificado</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Middle Section (2 Columns) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg">
+<!-- Left Column: Parámetros de Concesión y Reglas Fiscales -->
+<div class="xl:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase">Configuración Operativa</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Parámetros de Concesión y Reglas Fiscales</h2>
+</div>
+<span class="px-space-sm py-1 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Tuxpan, Ver.</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Card 1: Concesión -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="p-space-sm rounded-lg bg-surface-container-lowest text-primary shadow-sm">
+<span class="material-symbols-outlined text-[22px]">directions_bus</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface">Datos de Concesión Municipal Tuxpan</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Registro Oficial: <strong class="text-on-surface font-numeric-data text-numeric-data">#TXP-048</strong> • Transporte Urbano y Suburbano</span>
+</div>
+</div>
+<span class="self-start sm:self-center px-space-sm py-1 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Vigente</span>
+</div>
+<!-- Card 2: SAT CSD -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="p-space-sm rounded-lg bg-surface-container-lowest text-primary shadow-sm">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface">Certificados Sellos Digitales SAT (CSD)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Serie: <span class="font-numeric-data text-numeric-data">00001000000509842110</span> • Vigencia hasta <strong class="text-on-surface">Dic 2026</strong></span>
+</div>
+</div>
+<button class="self-start sm:self-center px-space-sm py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-fixed transition-colors cursor-pointer" type="button">
+            Renovar CSD
+          </button>
+</div>
+<!-- Card 3: Umbrales -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">tune</span>
+<span class="font-label-md text-label-md text-on-surface">Umbrales de Alerta Operativa</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Disparo automático de notificaciones</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex flex-col gap-space-xs shadow-sm">
+<label class="font-label-sm text-label-sm text-secondary uppercase" for="input-stock-min">Stock Mínimo de Refacciones</label>
+<div class="flex items-center justify-between">
+<input class="w-24 bg-surface-container-low rounded px-space-sm py-1 font-numeric-data text-numeric-data text-on-surface focus:outline-none" id="input-stock-min" type="number" value="15"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">unidades / SKU</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex flex-col gap-space-xs shadow-sm">
+<label class="font-label-sm text-label-sm text-secondary uppercase" for="input-km-prev">Kilometraje Preventivo</label>
+<div class="flex items-center justify-between">
+<input class="w-24 bg-surface-container-low rounded px-space-sm py-1 font-numeric-data text-numeric-data text-on-surface focus:outline-none" id="input-km-prev" step="500" type="number" value="10000"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">km recorridos</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Roles y Permisos de Acceso (RBAC) -->
+<div class="xl:col-span-5 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase">Control de Acceso</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Roles y Permisos de Acceso (RBAC)</h2>
+</div>
+<span class="font-numeric-data text-numeric-data text-secondary">5 Perfiles</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Role 1 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">shield_person</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Director General</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Acceso total • Aprobación financiera</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-lowest font-numeric-data text-numeric-data text-on-surface shadow-sm">3</span>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors cursor-pointer" onclick="openRoleToast('Director General')" type="button">
+              Editar permisos
+            </button>
+</div>
+</div>
+<!-- Role 2 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">account_balance</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Contador Fiscal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Timbrado CFDI 4.0 • Pólizas y SAT</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-lowest font-numeric-data text-numeric-data text-on-surface shadow-sm">5</span>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors cursor-pointer" onclick="openRoleToast('Contador Fiscal')" type="button">
+              Editar permisos
+            </button>
+</div>
+</div>
+<!-- Role 3 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">inventory_2</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Jefe de Almacén</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Entradas/Salidas SKU • Requisiciones</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-lowest font-numeric-data text-numeric-data text-on-surface shadow-sm">3</span>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors cursor-pointer" onclick="openRoleToast('Jefe de Almacén')" type="button">
+              Editar permisos
+            </button>
+</div>
+</div>
+<!-- Role 4 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">build</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Jefe de Taller</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Órdenes de servicio • Mantenimiento</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-lowest font-numeric-data text-numeric-data text-on-surface shadow-sm">4</span>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors cursor-pointer" onclick="openRoleToast('Jefe de Taller')" type="button">
+              Editar permisos
+            </button>
+</div>
+</div>
+<!-- Role 5 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">departure_board</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Despachador de Base</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Control de salidas • Registro de diésel</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-lowest font-numeric-data text-numeric-data text-on-surface shadow-sm">3</span>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm hover:bg-primary-container hover:text-on-primary transition-colors cursor-pointer" onclick="openRoleToast('Despachador de Base')" type="button">
+              Editar permisos
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Bitácora Inmutable de Auditoría y Seguridad -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">lock</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">Registro Criptográfico</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Bitácora Inmutable de Auditoría y Seguridad</h2>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<select class="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-space-sm py-1.5 rounded-lg focus:outline-none cursor-pointer" id="filter-result">
+<option value="ALL">Todos los resultados</option>
+<option value="Exitoso">Exitoso</option>
+<option value="Advertencia">Advertencia</option>
+<option value="Bloqueado">Bloqueado</option>
+</select>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase rounded-tl-lg">Timestamp</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase">Usuario</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase">Rol</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase">Módulo</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase">Acción Realizada</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase">Dirección IP</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-secondary uppercase text-center rounded-tr-lg">Resultado</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="audit-tbody">
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-result="Exitoso">
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant whitespace-nowrap">2025-05-14 10:42:18</td>
+<td class="py-3 px-4 font-label-md text-label-md text-on-surface">Lic. Mariana Vega</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface-variant">Contador Fiscal</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface">Finanzas</td>
+<td class="py-3 px-4 font-body-md text-body-md text-on-surface">Timbrado de Póliza <span class="font-numeric-data text-numeric-data text-primary">POL-2025-0589</span></td>
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant">187.190.42.118</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Exitoso</span>
+</span>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors" data-result="Exitoso">
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant whitespace-nowrap">2025-05-14 10:15:04</td>
+<td class="py-3 px-4 font-label-md text-label-md text-on-surface">Ing. Carlos Mendoza</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface-variant">Jefe de Almacén</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface">Inventario</td>
+<td class="py-3 px-4 font-body-md text-body-md text-on-surface">Ajuste de Stock <span class="font-numeric-data text-numeric-data text-primary">SKU-MB-4091</span></td>
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant">192.168.10.45</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Exitoso</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-result="Exitoso">
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant whitespace-nowrap">2025-05-14 09:58:33</td>
+<td class="py-3 px-4 font-label-md text-label-md text-on-surface">Ing. Roberto Morales</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface-variant">Director General</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface">Finanzas</td>
+<td class="py-3 px-4 font-body-md text-body-md text-on-surface">Autorización de Pago <span class="font-numeric-data text-numeric-data text-primary">F-8921</span></td>
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant">187.190.42.101</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Exitoso</span>
+</span>
+</td>
+</tr>
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors" data-result="Advertencia">
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant whitespace-nowrap">2025-05-14 09:21:47</td>
+<td class="py-3 px-4 font-label-md text-label-md text-on-surface">Téc. Jorge Salgado</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface-variant">Jefe de Taller</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface">Mantenimiento</td>
+<td class="py-3 px-4 font-body-md text-body-md text-on-surface">Cierre de Orden <span class="font-numeric-data text-numeric-data text-primary">OT-2025-0312</span> sin firma digital</td>
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant">192.168.12.88</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+<span>Advertencia</span>
+</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-result="Bloqueado">
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant whitespace-nowrap">2025-05-14 08:44:12</td>
+<td class="py-3 px-4 font-label-md text-label-md text-on-surface">Luis Hernández</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface-variant">Despachador de Base</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-on-surface">Configuración</td>
+<td class="py-3 px-4 font-body-md text-body-md text-on-surface">Intento de descarga de Certificados CSD SAT</td>
+<td class="py-3 px-4 font-numeric-data text-numeric-data text-on-surface-variant">192.168.15.203</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+<span>Bloqueado</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-space-sm bg-inverse-surface text-inverse-on-surface px-space-md py-3 rounded-xl shadow-xl font-label-md text-label-md" id="erp-toast">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed">info</span>
+<span id="erp-toast-msg">Operación completada</span>
+</div>
+</div>
+<script>
+  (function () {
+    const toast = document.getElementById('erp-toast');
+    const toastMsg = document.getElementById('erp-toast-msg');
+    let toastTimer;
+
+    function showToast(message) {
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    document.getElementById('btn-save-changes').addEventListener('click', () => {
+      showToast('Parámetros de concesión y reglas fiscales guardados correctamente.');
+    });
+
+    document.getElementById('btn-export-csv').addEventListener('click', () => {
+      showToast('Exportando bitácora de auditoría (CSV) con firma SHA-256...');
+    });
+
+    window.openRoleToast = function (roleName) {
+      showToast('Editor de permisos RBAC abierto para: ' + roleName);
+    };
+
+    const filterSelect = document.getElementById('filter-result');
+    const rows = document.querySelectorAll('#audit-tbody tr');
+
+    filterSelect.addEventListener('change', (e) => {
+      const val = e.target.value;
+      rows.forEach((row) => {
+        if (val === 'ALL' || row.getAttribute('data-result') === val) {
+          row.classList.remove('hidden');
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+    });
+  })();
+</script></main></div></body></html>
