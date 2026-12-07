@@ -1,0 +1,2 @@
+Este proyecto contiene elementos de diseño exportados desde Stitch en el directorio 'design/'. Crea una aplicación web completa y funcional que reproduzca fielmente estos diseños.
+haz lo mismo pero que solo sea con html, css y  javascrip para que sea mas facil de exportarlo a github You can hotlink images from the html
